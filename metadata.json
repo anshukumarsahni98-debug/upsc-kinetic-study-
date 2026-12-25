@@ -1,0 +1,6 @@
+{
+  "name": "UPSC 2027 — Kinetic Study Film",
+  "description": "A crisp 20-second editorial kinetic typography video for a disciplined UPSC 2027 study plan, with synchronized synthesized audio and video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
